@@ -9,9 +9,9 @@ module WorkshopUnits
   class Error < ArgumentError
   end
 
-  private INCH = 0.0254
+  private INCH =     0.0254
   private LB   = 0.45359237
-  private G    = 9.80665
+  private G    =    9.80665
   private LBF  = LB * G
   private FOOT = 12 * INCH
 
