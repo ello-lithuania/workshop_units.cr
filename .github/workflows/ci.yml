@@ -15,4 +15,4 @@ jobs:
       - uses: crystal-lang/install-crystal@v1
       - run: crystal spec --error-trace
       - run: crystal docs
-      - run: crystal tool format --check
+      - run: crystal tool format && git diff --exit-code
