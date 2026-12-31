@@ -1,0 +1,15 @@
+name: workshop_units
+version: 1.0.0
+
+description: |
+  Converts torque, pressure, air flow, power, mass and length, and finds the nearest inch fraction
+
+authors:
+  - Justas Arbatauskis
+
+crystal: ">= 1.0.0, < 2.0.0"
+
+license: MIT
+
+homepage: https://dirbtuvems.lt/
+repository: https://github.com/ello-lithuania/workshop_units.cr
